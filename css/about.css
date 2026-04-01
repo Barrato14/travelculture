@@ -1,0 +1,269 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  padding-top: 90px;
+}
+
+header {
+  background: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000; 
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.logo h1 {
+  color: #1fb2a6;
+  font-weight: 700;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+.logo {
+  font-size: 12px;
+  font-weight: 600;
+  color: #1e90ff;
+  text-decoration: none;
+}
+
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: #222;
+  font-weight: 500;
+  padding: 5px 8px;
+  border-radius: 5px;
+  display: inline-block;
+  text-decoration: none;   
+  transition: background 0.2s, color 0.2s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  background: #1fb2a6;
+  color: white;
+}
+.hero {
+    position: relative;
+    height: 90vh;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url(https://www.joinmytrip.com/blog/wp-content/uploads/2023/03/duy-pham-Cecb0_8Hx-o-unsplash.jpg);
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: left;
+    color: white;
+    padding-left: 80px;
+    padding-right: 40px;
+}
+.ms {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 40px auto;
+  max-width: 1200px;
+  color: #ffffff;
+}
+
+.country-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 12px;
+  flex: 1 1 300px;
+  max-width: 400px;
+  min-height: 350px;
+  text-decoration: none;
+  color: #1f2965;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  padding: 30px;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+
+.country-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.country-card h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 15px 0;
+  z-index: 11;
+  color: #1f2965;
+}
+
+.country-card p {
+  flex: 1;
+  margin: 0;
+  line-height: 1.6;
+  color: #4a5568;
+  font-size: 0.95rem;
+  z-index: 11;
+}
+.country-card::after {
+  content: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='%231f2965' width='36' height='36'><path d='M12 8l12 12-12 12M20 20l8-8'/></svg>");
+  position: absolute;
+  bottom: 18px;
+  right: 18px;
+  z-index: 10;
+  transition: all 0.3s ease;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+}
+
+.country-card:hover::after {
+  width: 42px;
+  height: 42px;
+  bottom: 15px;
+  right: 15px;
+  filter: drop-shadow(0 3px 6px rgba(0,0,0,0.3));
+}
+
+.footer {
+    background: #183a36;
+    color: #d8e5e2;
+    padding: 60px 40px 20px;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.footer-left {
+    max-width: 320px;
+}
+
+.logos {
+    font-size: 48px;
+    font-weight: 300;
+}
+
+.brand {
+    letter-spacing: 3px;
+    margin-top: 5px;
+}
+
+.sub {
+    font-size: 12px;
+    opacity: 0.7;
+    margin-bottom: 20px;
+}
+
+.description {
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.socials {
+    display: flex;
+    gap: 10px;
+}
+
+.socials-link {
+    text-decoration: none;
+    color: white;
+}
+
+.socials span {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    background: #2a4a45;
+    border-radius: 6px;
+    text-align: center;
+    line-height: 35px;
+    font-size: 14px;
+}
+
+.footer-right li:hover,
+.footer-middle p:hover {
+    color: white;
+    transform: translateX(5px);
+    transition: 0.3s;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+.footer-middle {
+    max-width: 300px;
+}
+
+.footer-middle h4 {
+    margin-bottom: 15px;
+}
+
+.bold {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.footer-middle p {
+    margin: 4px 0;
+}
+
+.link {
+    margin-top: 10px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.footer-right ul {
+    list-style: none;
+}
+
+.footer-right li {
+    margin-bottom: 12px;
+    cursor: pointer;
+}
+
+.footer-bottom {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.partners {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    font-weight: bold;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #3a5a55;
+    margin: 30px 0;
+}
+
+.footer-bottom p {
+    font-size: 14px;
+}
